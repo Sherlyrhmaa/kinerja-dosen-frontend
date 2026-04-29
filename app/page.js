@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Pencil, Trash2, TrendingUp, Calendar, CheckCircle, FileText, BookOpen, Users, UsersRound, CalendarDays, Clock, Percent } from 'lucide-react';
 
-const STRAPI_URL = 'https://young-hero-905ddfaf2b.strapiapp.com';
+const STRAPI_URL = 'https://secure-virtue-d35870a0ac.strapiapp.com';
 const STRAPI_API_URL = `${STRAPI_URL}/api`;
 
 // ============ FETCH FUNCTIONS ============
